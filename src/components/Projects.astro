@@ -2,7 +2,19 @@
 import { Image } from "astro:assets";
 
 const projects = [
-
+  {
+    title: "Ghost Font Solver",
+    description: "A tool to decode motion-vector based noise fonts.",
+    image: "/assets/ghostfont.png",
+    url: "https://github.com/RandomHuman97/defeat-ghost-font",
+    tags: ["C++","OCR","Computer Vision","AI","High-Performance"]
+  },
+  {
+    title: "openAllo",
+    image: "/assets/openallo.svg",
+    description: "A high-performance password recovery tool for OpenStego data hidden inside images.",
+    tags: ["C++","HIP","CUDA","GPU","High-Performance"]
+  },
   {
     title: "Soccer with Planetary Physics",
     description: "A soccer game built in raylib with planetary / n-body physics.",
@@ -46,6 +58,14 @@ const projects = [
     url: "https://lineontime.example.com",
     tags: ["React", "IoT", "Embedded", "FastAPI", "AI"],
     circleImage: true,
+  },
+  {
+    title: "hearTube",
+    description:"A automated descriptive audio narration generator for visually impaired users.",
+    image: "/assets/heartube.png",
+    url: "https://github.com/RandomHuman97/hearTube",
+    tags: ["Python","FastAPI","React", "AI", "Accessibility"],
+  
   }
 ];
 ---
