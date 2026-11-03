@@ -116,7 +116,7 @@ const projects = [
   <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 auto-rows-fr gap-4 w-full">
     {projects.map((project) => (
       <div
-        class="bg-light rounded-2xl p-5 shadow-xl flex flex-col min-w-0 hover:outline outline-12 outline-darke transition "
+        class="bg-light rounded-2xl p-5 shadow-xl flex flex-col min-w-0 hidden:!hidden hover:outline outline-12 outline-darke transition "
         data-search-item
         data-search-text={`${project.title} ${project.tags.join(' ')}`.toLowerCase()}
       >
