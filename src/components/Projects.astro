@@ -113,10 +113,10 @@ const projects = [
     </button>
   </div>
 
-  <div class="columns-1 sm:columns-2 lg:columns-3 gap-4 w-full space-y-4">
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 auto-rows-fr gap-4 w-full">
     {projects.map((project) => (
       <div
-        class="bg-light rounded-2xl p-5 shadow-xl break-inside-avoid  hover:outline outline-12 outline-darke transition "
+        class="bg-light rounded-2xl p-5 shadow-xl flex flex-col min-w-0 hover:outline outline-12 outline-darke transition "
         data-search-item
         data-search-text={`${project.title} ${project.tags.join(' ')}`.toLowerCase()}
       >
@@ -125,12 +125,12 @@ const projects = [
          height={512}
           src={project.image}
           alt={project.title}
-          class={`mb-4 mx-auto max-h-48 object-contain ${project.circleImage ? 'rounded-full' : ' '}`}
+          class={`mb-4 mx-auto h-48 w-full shrink-0 object-contain ${project.circleImage ? 'rounded-full' : ' '}`}
         />
         <h3 class="text-xl font-bold mb-2">{project.title}</h3>
         <p class="text-gray-500">{project.description}</p>
 
-        <div class="flex flex-wrap justify-start">
+        <div class="flex flex-wrap justify-start mt-auto">
           {project.tags.filter(Boolean).map((tag) => (
             <span
               class="inline-block px-3 py-1 mr-2 rounded-full bg-dark text-darkest hover:scale-105 hover:cursor-pointer transition-transform font-medium mt-4"
